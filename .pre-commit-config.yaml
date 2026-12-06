@@ -32,6 +32,6 @@ repos:
       - id: ty-check
         name: ty-check
         language: python
-        entry: ty check --ignore=unresolved-import
+        entry: ty check --ignore=import-not-found
         pass_filenames: false
         additional_dependencies: [ty]
