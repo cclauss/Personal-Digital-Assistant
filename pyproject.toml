@@ -17,7 +17,7 @@ dynamic = [ "version" ]
 
 dependencies = [
   "pyaudio==0.2.14",
-  "pygame-ce==2.5.8",
+  "pygame-ce==2.5.9",
   "pyjokes==0.8.3",
   "pyttsx3==2.99",
   "speechrecognition==3.18.0",
